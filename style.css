@@ -1,0 +1,162 @@
+/*index.html*/
+* {
+    margin:0;
+    padding:20px auto;
+    color:#fff;
+    font-size: 20px;
+    position: relative;
+}
+
+.header {
+    background-color:#000;
+    width:100%;
+    height:140px;
+    font-family:cormorant garamond;
+    text-transform:capitalize;
+}
+
+.header .brand {
+    position: absolute;
+    font-size:30px;
+    padding:20px;
+    font-family: cormorant garamond;
+}
+
+
+.header ul {
+    display:inline-flex;
+    padding:10px;
+    text-decoration: none;
+}
+
+.header ul li {
+    position: relative;
+    top: 60px;
+    padding: 10px;
+    list-style:none;
+}
+
+.header img {
+    height:90px; 
+    float:right;
+    padding:15px;
+}
+
+.header ul li:hover {
+    font-size:25px;
+    color:rgb(200 80 255);
+}
+
+
+main {
+    background-image:url('header-bg.jpg');
+    background-position:cover;
+    background-size:100%;
+}
+
+.sub-heading {
+    width:100%;
+    height:vh;
+    font-style:italic;
+    text-align:center;
+    text-shadow:3px 3px 6px blue;
+}
+
+.sub-heading h2 {
+    text-decoration:underline;
+    padding:20px;
+}
+
+
+.cases {
+    padding:20px auto;
+    width:100%;
+    height:vh;
+    display:flex;
+    flex-flow:row wrap;
+    text-shadow:3px 3px 6px blue;
+}
+
+.case {
+    margin:30px Auto;
+    flex-basis:25%;
+}
+
+.cases .case img {
+    width:250px;
+    height:350px;
+}
+
+button {
+    width:70%;
+    color:#111;
+    font-weight:600;
+    background-color:#ddd;
+    }
+
+.footer {
+    padding:20px 0px;
+    width:100%;
+    text-transform:capitalize;
+    text-align:center;
+    background-color:#000;
+}
+
+/*about.html*/
+.about {
+    height:420px;
+    background-image:url('header-bg.jpg');
+    background-position:cover;
+    background-size:100%;
+    padding:20px;
+}
+
+.about h3 {
+    text-align:center;
+    padding:20px;
+    text-decoration:underline;
+}
+
+.about-list {
+    position: relative;
+    top: 60px;
+    padding: 10px;
+    list-style:none;
+}
+
+
+/*style.html*/
+form {
+    width:70%;
+    padding:30px;
+    position:center;
+}
+
+input, select {
+    width:100%;
+    color:#000000;
+}
+
+.style-case {
+    width:100%;
+    height:vh;
+    display:flex;
+    flex-flow:row wrap;
+    text-shadow:3px 3px 6px blue;
+    background-image:url('header-bg.jpg');
+    background-position:center;
+    background-size:100%;
+}
+
+.style-case .img-case {
+    margin:10px;
+    width:90px;
+    flex-basis:22%;
+    text-align:center;
+}
+
+.style-case .img-case img {
+    width:100%;
+    height:95%;
+}
+
